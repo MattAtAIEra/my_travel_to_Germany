@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hi-Q 旁白試聽：年輕陽光版</title>
+<meta name="claude:search" content="Hi-Q 品牌影片旁白試聽頁，六個年輕、溫柔、陽光的 Gemini 台灣腔聲音，三女三男，可切換純人聲或加背景音樂。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#06263b;--ink:#eef7f8;--dim:#a3c3cd;--line:#1d4a61;--hi:#5fd6cf}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+main{max-width:760px;margin:auto;padding:32px 16px 48px}
+h1{font-size:28px;line-height:1.35;margin:0 0 8px}
+p{margin:0}.dim{color:var(--dim)}
+.sw{display:flex;gap:10px;align-items:center;min-height:44px;margin:16px 0;cursor:pointer}
+.sw input{width:20px;height:20px;accent-color:var(--hi)}
+.v{border-top:1px solid var(--line);padding:20px 0}
+.v h2{font-size:22px;line-height:1.4;margin:0}.v h2 span{color:var(--hi);margin-inline-end:12px}
+audio{display:block;width:100%;margin-top:12px}
+:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
+.t{border-top:1px solid var(--line);padding-top:20px}.t p+p{margin-top:10px}.t h2{font-size:18px;margin:0 0 8px}
+</style></head><body><main>
+<h1>年輕陽光版旁白試聽</h1>
+<p class="dim">三個女聲、三個男聲，都唸同一份改得口語一點的完整旁白，音量已調成接近。</p>
+<label class="sw"><input id="m" type="checkbox">加上影片的背景音樂</label>
+<section class="v"><h2><span>A</span>女聲 Leda</h2><p class="dim">長度 1:49</p><audio controls preload="metadata" data-k="A" aria-label="A 女聲 Leda"></audio></section>
+<section class="v"><h2><span>B</span>女聲 自訂聲音，22 歲設定</h2><p class="dim">長度 1:34</p><audio controls preload="metadata" data-k="B" aria-label="B 女聲 自訂聲音，22 歲設定"></audio></section>
+<section class="v"><h2><span>C</span>女聲 Aoede</h2><p class="dim">長度 1:47</p><audio controls preload="metadata" data-k="C" aria-label="C 女聲 Aoede"></audio></section>
+<section class="v"><h2><span>D</span>男聲 Puck</h2><p class="dim">長度 1:50</p><audio controls preload="metadata" data-k="D" aria-label="D 男聲 Puck"></audio></section>
+<section class="v"><h2><span>E</span>男聲 Achird</h2><p class="dim">長度 1:46</p><audio controls preload="metadata" data-k="E" aria-label="E 男聲 Achird"></audio></section>
+<section class="v"><h2><span>F</span>男聲 自訂聲音，22 歲設定</h2><p class="dim">長度 1:28</p><audio controls preload="metadata" data-k="F" aria-label="F 男聲 自訂聲音，22 歲設定"></audio></section>
+<section class="t"><h2>這次唸的稿子</h2><p>海洋，是地球的命脈。它孕育萬物，一刻也不休息呢。</p><p>所以啊，永續不只是一句口號，而是一起動手做。比起敬畏自然，我們更相信，萬物之間，可以好好地彼此尊重。</p><p>我們是 Hi-Q 中華海洋生技，一直在研究海洋。在被稱作「大海的禮讚」的褐藻裡，我們找到了產品的核心：褐藻醣膠！</p><p>在馬祖，我們和對生態友善的養殖場一起合作。從養殖、採收到乾燥，每一步都順著大自然的節奏，不讓環境多一分負擔。</p><p>來到屏東，科研團隊用特殊的水解技術，把褐藻醣膠的分子量，從二十萬道爾頓，降到一千五百道爾頓。過程不使用有機溶劑，也大幅降低了重金屬含量喔。</p><p>好的原料，當然要經得起驗證。我們和海內外多所大學和醫院合作，累積了七十五篇醫學文獻，裡面也包含人體臨床研究。</p><p>從人的保健、寵物的健康，到餐桌上的鱻食，Hi-Q 把海洋的力量，帶進你的每一天！</p><p>在屏東養殖場，我們用免換水的室內生態循環技術，把魚兒的排泄物變成養分，節省飼料，也少抽一點地下水。</p><p>在台北的褐藻生活館，我們分享健康，也陪伴弱勢的孩子和家庭。</p><p>自然、健康、快樂，是我們一直以來的堅持。讓每個角落都暖暖的，讓每道小小的縫隙，都照得到光。</p><p>Hi-Q 中華海洋生技。</p></section>
+</main><script>{
+const A=[...document.querySelectorAll('audio')],m=document.getElementById('m'),B={};
+const get=async n=>B[n]??=URL.createObjectURL(await(await fetch(n+'.mp3')).blob());
+async function load(a){const n=a.dataset.k+(m.checked?'m':''),t=a.currentTime,p=!a.paused;const u=await get(n);if(n!==a.dataset.k+(m.checked?'m':''))return;a.src=u;a.currentTime=t;if(p)a.play()}
+A.forEach(a=>{load(a);a.onplay=()=>A.forEach(b=>b!==a&&b.pause())});m.onchange=()=>A.forEach(load);
+}</script></body></html>
